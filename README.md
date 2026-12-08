@@ -6,6 +6,7 @@ Animated React UI components. Copy a file into your project and use it.
 |-----------|--------|
 | Beacon Dial | [beacon-dial](./beacon-dial) |
 | Daylight Slider | [daylight-slider](./daylight-slider) |
+| Glyph Gaze | [glyph-gaze](./glyph-gaze) |
 | Jigsaw Crank | [jigsaw-crank](./jigsaw-crank) |
 | Kelp Dash | [kelp-dash](./kelp-dash) |
 | Neon Tabs | [neon-tabs](./neon-tabs) |
